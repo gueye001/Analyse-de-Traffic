@@ -25,52 +25,6 @@ Ce projet vise à **prédire le niveau de congestion du trafic 5 minutes dans le
 
 ---
 
-## 🚀 Installation et utilisation
-
-### Prérequis
-
-- Python 3.8+
-- GPU CUDA (recommandé pour l'extraction de features et l'entraînement)
-- Accès au dataset Zindi : [reencoded-barbados-traffic](https://zindi.africa/competitions/barbados-traffic-analysis-challenge/data)
-
-### 1. Cloner le repository
-
-```bash
-git clone https://github.com/gueye001/Analyse-de-Traffic.git
-cd Analyse-de-Traffic
-```
-
-### 2. Créer un environnement virtuel (recommandé)
-
-```bash
-# Avec venv
-python -m venv env
-source env/bin/activate        # Linux / macOS
-env\Scripts\activate           # Windows
-
-# Ou avec conda
-conda create -n barbados python=3.10
-conda activate barbados
-```
-
-### 3. Installer les dépendances
-
-```bash
-pip install -r requirements.txt
-```
-
-> ⚠️ Pour PyTorch avec support CUDA, visiter [pytorch.org](https://pytorch.org/get-started/locally/) et adapter la commande à ta version de CUDA.
-
-
-### 💡 Alternative — Kaggle (GPU gratuit)
-
-1. Importer les notebooks dans [Kaggle](https://www.kaggle.com)
-2. Ajouter le dataset `reencoded-barbados-traffic`
-3. Activer le GPU dans les paramètres du notebook
-4. Lancer dans l'ordre ci-dessus
-
----
-
 ## 🔍 Notebook 1 — EDA
 
 Analyse exploratoire complète avant toute modélisation :
