@@ -36,8 +36,8 @@ Ce projet vise à **prédire le niveau de congestion du trafic 5 minutes dans le
 ### 1. Cloner le repository
 
 ```bash
-git clone https://github.com/ton-username/barbados-traffic-challenge.git
-cd barbados-traffic-challenge
+git clone https://github.com/gueye001/Analyse-de-Traffic.git
+cd Analyse-de-Traffic
 ```
 
 ### 2. Créer un environnement virtuel (recommandé)
